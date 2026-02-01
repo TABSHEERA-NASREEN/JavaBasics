@@ -1,0 +1,5 @@
+package com.alldemo.web.model;
+
+public class Student {
+
+}

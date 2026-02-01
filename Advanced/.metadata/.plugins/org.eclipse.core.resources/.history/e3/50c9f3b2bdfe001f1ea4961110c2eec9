@@ -1,0 +1,14 @@
+package com.alldemo.web.dao;
+
+import com.alldemo.web.model.Student;
+
+public class StudentDao {
+	
+	public Student getStudent(int id) {
+		Student s = new Student();
+		
+		
+	}
+
+	
+}

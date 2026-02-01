@@ -1,0 +1,35 @@
+package com.hibernate.nazi.DemoHibernate;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "student")
+public class Student { //POJO 
+
+	@Id
+	private int id;
+	
+	private String name;
+	private int marks;
+	
+	public int getMarks() {
+		return marks;
+	}
+	public void setMarks(int marks) {
+		this.marks = marks;
+	}
+	public int getRollno() {
+		return id;
+	}
+	public void setId(int rollno) {
+		this.id = rollno;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	
+	
+}

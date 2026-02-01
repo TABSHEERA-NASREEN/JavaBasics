@@ -1,0 +1,93 @@
+
+------------------------------------------------Strings---------------------------------
+2) By new keyword
+String s=new String("Welcome");//creates two objects and one reference variable
+In such case, JVM will create a new string object in normal (non-pool) heap memory, and the literal "Welcome" will be placed in the string constant pool.
+The variable s will refer to the object in a heap (non-pool).
+
+public class ArrayListExample {
+
+public static void main(String args[])
+{
+//creating an instance of ArrayList
+List<Float> list = new ArrayList<Float>();
+//adding element to arraylist
+list.add(12.4f);
+list.add(34.6f);
+list.add(56.8f);
+list.add(78.9f);
+//iteration over ArrayList using for-each loop
+for(Float f:list)
+{
+System.out.println(f);
+}
+}
+
+----------Collection frameworks-----------------------
+
+https://www.geeksforgeeks.org/collections-in-java-2/
+
+-------------Junit---------------------------------
+https://www.tutorialspoint.com/junit/junit_test_framework.htm
+
+The following table provides a list of annotations and their meaning in JUnit −
+
+Sr.No.	Annotation & Description
+1
+@Test
+
+The Test annotation tells JUnit that the public void method to which it is attached can be run as a test case.
+
+2
+@Before
+
+Several tests need similar objects created before they can run. Annotating a public void method with @Before causes that method to be run before each Test method.
+
+3
+@After
+
+If you allocate external resources in a Before method, you need to release them after the test runs. Annotating a public void method with @After causes that method to be run after the Test method.
+
+4
+@BeforeClass
+
+Annotating a public static void method with @BeforeClass causes it to be run once before any of the test methods in the class.
+
+5
+@AfterClass
+
+This will perform the method after all tests have finished. This can be used to perform clean-up activities.
+
+6
+@Ignore
+
+The Ignore annotation is used to ignore the test and that test will not be executed
+
+
+https://www.tutorialspoint.com/junit/junit_parameterized_test.htm --- important
+
+
+
+--------------------------
+Mockito is a popular mocking framework for Java that simplifies the process of writing unit tests. It allows you to create mock objects and stub their behavior, which helps you isolate the code you want to test from its dependencies.
+Key features of Mockito:
+Simple API:
+Mockito provides a clean and intuitive API for creating and interacting with mock objects.
+Powerful mocking capabilities:
+You can easily stub method calls, verify interactions with mocks, and simulate exceptions.
+Integration with testing frameworks:
+Mockito seamlessly integrates with popular testing frameworks like JUnit and TestNG
+--------------------------------------------------
+Common Mockito methods:
+Mockito.mock(): Creates a mock object of a given class or interface.
+Mockito.when(): Specifies the behavior of a mock object when a particular method is called.
+Mockito.thenReturn(): Sets the value to be returned when a mocked method is called.
+Mockito.verify(): Verifies that a specific method was called on a mock object.
+Mockito.any(): Matches any argument passed to a mocked method.
+Benefits of using Mockito:
+Improved testability: Mockito helps you write tests for code that has complex dependencies.
+Faster test execution: Mocking dependencies can make your tests run faster compared to using real dependencies.
+Clearer test intent: Mockito's API makes your test code more readable and easier to understand.
+
+------------------------------------------------------------------
+

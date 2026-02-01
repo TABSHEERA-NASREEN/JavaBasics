@@ -1,0 +1,5 @@
+package com.jpa.nazi.JPADemo;
+
+public class Student {
+
+}

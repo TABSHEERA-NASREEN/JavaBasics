@@ -1,0 +1,22 @@
+package com.alldemo.web.dao;
+
+import java.sql.Connection;
+
+import com.alldemo.web.model.Student;
+
+public class StudentDao {
+	Connection conn;
+	String url = "jdbc:mysql://localhost:3306/demo1";
+    String user = "root";
+    String pass = "root";
+	
+	public Student getStudent(int id) {
+		Student s = new Student();
+		s.setId(1);
+		s.setName("Nazi");
+		return s;
+		
+	}
+
+	
+}

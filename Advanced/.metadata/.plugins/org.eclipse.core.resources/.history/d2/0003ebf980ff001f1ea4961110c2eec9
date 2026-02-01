@@ -1,0 +1,5 @@
+package com.hibernate.nazi.DemoHibernate;
+
+public class Student {
+
+}

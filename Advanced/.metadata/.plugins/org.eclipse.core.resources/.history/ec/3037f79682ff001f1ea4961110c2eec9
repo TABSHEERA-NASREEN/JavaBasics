@@ -1,0 +1,13 @@
+package com.hibernate.nazi.DemoHibernate;
+
+/**
+ * Hello world!
+ */
+public class App {
+    public static void main(String[] args) {
+        System.out.println("Hello World!");
+        Student nazi = new Student();
+        nazi.setRollno(21);
+        nazi.setName("Naziya");
+    }
+}

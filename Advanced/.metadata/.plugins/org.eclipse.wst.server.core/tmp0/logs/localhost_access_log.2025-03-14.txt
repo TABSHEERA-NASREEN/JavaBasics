@@ -1,0 +1,9 @@
+127.0.0.1 - - [14/Mar/2025:22:02:41 -0400] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [14/Mar/2025:22:02:41 -0400] "GET /RestDemo/WEB-INF/classes/com/nazi/rest/RestDemo/MyResource.java HTTP/1.1" 404 683
+0:0:0:0:0:0:0:1 - - [14/Mar/2025:22:02:43 -0400] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [14/Mar/2025:22:03:13 -0400] "GET /RestDemo/WEB-INF/classes/com/nazi/rest/RestDemo/MyResource.java HTTP/1.1" 404 683
+127.0.0.1 - - [14/Mar/2025:22:04:42 -0400] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [14/Mar/2025:22:04:42 -0400] "GET /RestDemo/WEB-INF/classes/com/nazi/rest/RestDemo/MyResource.java HTTP/1.1" 404 683
+0:0:0:0:0:0:0:1 - - [14/Mar/2025:22:06:26 -0400] "GET /RestDemo/webapi/myresource HTTP/1.1" 404 683
+0:0:0:0:0:0:0:1 - - [14/Mar/2025:22:07:19 -0400] "GET /restdemo/webapi/myresource HTTP/1.1" 404 786
+0:0:0:0:0:0:0:1 - - [14/Mar/2025:22:08:11 -0400] "GET /webapi/myresource HTTP/1.1" 404 773

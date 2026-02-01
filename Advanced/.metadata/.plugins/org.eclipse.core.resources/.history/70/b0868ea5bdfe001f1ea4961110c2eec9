@@ -1,0 +1,5 @@
+package com.alldemo.web.dao;
+
+public class StudentDao {
+
+}

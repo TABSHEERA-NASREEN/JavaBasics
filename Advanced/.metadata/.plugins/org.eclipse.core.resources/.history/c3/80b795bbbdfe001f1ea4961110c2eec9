@@ -1,0 +1,15 @@
+package com.alldemo.web.dao;
+
+import com.alldemo.web.model.Student;
+
+public class StudentDao {
+	
+	public Student getStudent(int id) {
+		Student s = new Student();
+		a.setId(1);
+		a.setName("Nazi");
+		
+	}
+
+	
+}

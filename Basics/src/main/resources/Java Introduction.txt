@@ -1,0 +1,253 @@
+Java is an object oriented programming language. -> everything is object
+
+what is java: Java is a programming language and a platform. Java is a high level, robust, object-oriented and secure programming language
+Platform: Any hardware or software environment in which a program runs, is known as a platform.
+Since Java has a runtime environment (JRE) and API, it is called a platform.
+Type of java applications: 4
+    1. StandAlone application:  Desktop or window applications, Traditional software that needs to be installed. AWT ans Swing are used
+    2. Web application:  application runs on server side and creates a dynamic page. Serverlet, jsp, spring, struts, hibernate are used
+    3. Enterprise application: applications that are distributed (banking application). Advantages->High level security, load balancing, Clustering. EJB is used
+    4. Mobile application: application which is created for mobile devices. Android and Java ME are used
+
+Types of Java Platforms / Editions: 4
+    1. Java standard Edition (SE): . It includes Java programming APIs such as java.lang, java.io, java.net, java.util, java.sql etc. It includes core topics like OOPs, String, Regex, Exception, Inner classes, Multithreading, I/O Stream, Networking, AWT, Swing, Reflection, Collection, etc.
+    2. Java Enterprise Edition (EE): enterprise platform that is mainly used to develop web and enterprise applications. It is built on top of the Java SE platform. It includes topics like Servlet, JSP, Web Services, EJB, JPA, etc
+    3. Java ME (Micro Edition): micro platform dedicated to mobile applications
+    4. JavaFX : develop rich internet applications. lightweight user interface API
+
+History: Developed by Sun microsystems(now a subsidary of oracle). James Goasling is father of java. 1995 java was publicaly released.
+        The primary goal of Java was to be simple, secure, platform-independent and portable.
+
+Features of java:
+    1.Simple
+    2.Object-Oriented
+    3.Portable
+    4.Platform independent (WORA write once run anywhere)
+    5.Secured
+    6.Robust
+    7.Architecture neutral
+    8.Interpreted
+    9.High Performance
+    10.Multithreaded
+    11.Distributed
+    12.Dynamic
+
+C++ is also object oriented language. try to observe difference between c++ and java and python also.
+
+Simple java program:
+
+Java code is first compiled into bytecode, which is then interpreted by the JVM.
+
+Commands: javac HelloWorld.java
+java HelloWorld
+
+You can have multiple classes in one java file
+eg: D.java:
+Class A {}
+Class B {}
+Class C {} -> main method
+Compile command: javac D.java -> so when you compile A.class, B.class, C.class will be generated
+Run: java C
+
+JVM -> JRE -> JDK
+
+Variables: A variable is a container which holds the value.
+    A variable is the name of a reserved area allocated in memory. (vary + able) which means value can be changed
+
+int data=50;//Here data is variable
+
+There are three types of variables in Java:
+1.local variable : A variable declared inside the body of the method is called local variable.
+                   You can use this variable only within that method and the other methods in the class aren't even aware that the variable exists.
+                   A local variable cannot be defined with "static" keyword.
+
+2.instance variable : A variable declared inside the class but outside the body of the method, is called an instance variable.
+                      It is not declared as static.
+                      It is called an instance variable because its value is instance-specific and is not shared among instances
+3.static variable: A variable that is declared as static is called a static variable. It cannot be local.
+                You can create a single copy of the static variable and share it among all the instances of the class.
+                Memory allocation for static variables happens only once when the class is loaded in the memory.
+
+-----------------------------------------------------------------
+Data types:
+
+Data Types in Java
+Data types specify the different sizes and values that can be stored in the variable.
+2 Types: 1. primitive 2. non-primitive
+
+Primitive data types: The primitive data types include boolean, char, byte, short, int, long, float and double.
+these are the building blocks of data manipulation.  most basic data types available in Java language
+
+Non-primitive data types: The non-primitive data types include Classes, Interfaces, and Arrays.
+
+Java is statically typed programming language. -> ALl variables must be declared before used.
+
+
+Data Type    Default Value   Default size
+boolean        false           1 bit
+char          '\u0000'        2 byte
+byte             0            1 byte
+short            0            2 byte
+int              0            4 byte
+long             0L           8 byte
+float           0.0f          4 byte
+double          0.0d            8 byte
+
+Non primitive: class(objects has behaviour and state), interfaces (enums), arrays, collections(lists, map, hashsets) which can grow & shrink in size
+
+Operators: Its a symbol used to perform operation. Eg: +,-,*,/,%,|| etc.
+
+There are many types of operators:
+
+1. Unary Operator :  require only one operand.
+                    used to perform various operations i.e.:
+                               incrementing/decrementing a value by one eg: sum++, sum--, ++sum ,--sum
+                               negating an expression eg: int a= 10 ->  ~a will be -11
+                               inverting the value of a boolean boolean a= false, !a -> true
+2. Arithmetic Operator : used to perform addition, subtraction, multiplication, and division. Basic mathematics operations
+                            a+b, a-b, a*b, a/b, a%b
+3. Shift Operator : left shift operator << is used to shift all of the bits in a value to the left side of a specified number of times.
+                    eg 10<<3 -> 10*2^3 = 80
+                    Java right shift operator >> is used to move the value of the left operand to right by the number of bits specified by the right operand.
+                    eg 10>>3 -> 10/2^3 = 1
+4. Relational Operator: comparison: < > <= >= instanceof equality: == !=
+5. Bitwise Operator : The bitwise & operator always checks both conditions whether first condition is true or false.
+                      The bitwise | operator always checks both conditions whether first condition is true or false.
+6. Logical Operator : The logical && operator doesn't check the second condition if the first condition is false.
+                      It checks the second condition only if the first one is true.
+                      The logical || operator doesn't check the second condition if the first condition is true.
+                      It checks the second condition only if the first one is false.
+7. Ternary Operator :  Java Ternary operator is used as one line replacement for if-then-else statement and used a lot in Java programming.
+                        It is the only conditional operator which takes three operands.
+                        eg: int min=(a<b)?a:b;
+8. Assignment Operator: Java assignment operator is one of the most common operators.
+                         It is used to assign the value on its right to the operand on its left.
+                         eg: a=10 b=1; b=b+4 ->  b+=4 a-=b ->(a=a-b)
+---------------------------------------------------------------------------------------------------------
+Java Keywords: also known as reserved words.
+     particular words that act as a key to a code.
+     These are predefined words by Java so they cannot be used as a variable or object name or class name.
+abstract, boolean, break, byte, case, catch, char, class, continue, default, do, double, else, enum, extends, final, finally, float,
+for,if, implement,import, instanceof, int, interface, long, native, new, null, package, private,protected, public
+return, short, static, strictfp, super, switch, synchronized, this, throw, transient, try, void,
+volatile, while
+---------------------------------------------------------------------------
+
+Control statements:
+if else, for loop, while loop, do while, switch, break, continue, goto
+
+Java provides statements that can be used to control the flow of Java code.
+Such statements are called control flow statements. It is one of the fundamental features of Java, which provides a smooth flow of program.
+3 Types:
+1. Decision making -> if, switch
+2. loop statement -> for, for each, while, do-while
+3. jump statement -> break, continue
+
+1. Decision-Making statements: decides which statement needs to be executed. checks the boolean condition and based on result decide the flow.
+   if: condition is specified in if based on result flow is continued.
+   a.Simple if statement
+   b.if-else statement
+   c.if-else-if ladder
+   d.Nested if-statement
+
+   Switch statement: similar to if-else-if. contains multiple blocks of code called cases, and a single case is executed based on the variable which is being switched.
+   The case variables can be int, short, byte, char, or enumeration. String type is also supported since version 7 of Java
+   Cases cannot be duplicate
+   Default statement is executed when any of the case doesn't match the value of expression. It is optional.
+   Break statement terminates the switch block when the condition is satisfied.
+   It is optional, if not used, next case is executed.
+   While using switch statements, we must notice that the case expression will be of the same type as the variable. However, it will also be a constant value.
+
+2. In Java, for loop is similar to C and C++.
+   It enables us to initialize the loop variable, check the condition, and increment/decrement in a single line of code.
+   We use the for loop only when we exactly know the number of times, we want to execute the block of code
+   Java for-each loop
+    Java provides an enhanced for each loop to traverse the data structures like array or collection. In the for-each loop, we don't need to update the loop variable
+   The while loop is also used to iterate over the number of statements multiple times.
+   However, if we don't know the number of iterations in advance, it is recommended to use a while loop.(entry controlled loop)
+   The do-while loop checks the condition at the end of the loop after executing the loop statements.
+    When the number of iteration is not known and we have to execute the loop at least once, we can use do-while loop. (exit controlled loop)
+
+3.Jump statements are used to transfer the control of the program to the specific statements
+  the break statement is used to break the current flow of the program and transfer the control to the next statement outside a loop or switch statement.
+   However, it breaks only the inner loop in the case of the nested loop.
+   Unlike break statement, the continue statement doesn't break the loop, whereas, it skips the specific part of the loop and jumps to the next iteration of the loop immediately.
+------------------------------------------
+calculator - user
+Java inner class or nested class is a class that is declared inside the class or interface.
+it can access all the members of the outer class, including private data members and methods.
+Nested classes are used to develop more readable and maintainable code because it logically group classes and interfaces in one place only.
+Code Optimization: It requires less code to write.
+Difference between nested class and inner class in Java
+An inner class is a part of a nested class. Non-static nested classes are known as inner classes.
+
+Types of Nested classes
+There are two types of nested classes non-static and static nested classes. The non-static nested classes are also known as inner classes.
+
+1.Non-static nested class (inner class)
+    Member inner class
+    Anonymous inner class
+    Local inner class
+2. Static nested class
+Type                        Description
+Member Inner Class          A class created within class and outside method.
+Anonymous Inner Class       A class created for implementing an interface or extending class. The java compiler decides its name.
+Local Inner Class           A class was created within the method.
+Static Nested Class         A static class was created within the class.
+Nested Interface            An interface created within class or interface.
+
+Multi threading is a conceptual programming paradigm where a program is divided into multiple sub programs which can be implemented at same time in parallel.
+The processer switches between diff threads/parts of program
+A thread is a light weight process. To create thread we create in form of objects which contain run() methods. The run() method is called by invoking start() method.
+2 ways to create thread:
+1. By creating a thread class. For this u need to extend thread class. (java.lang.thread)
+        Implement run() method, then create Thread t = new Thread(); and call start() -> t.start();
+2. By converting a class to thread. For this u have to implement runnable interface.
+        egg Multi1
+
+ Lifecycle of thread: (in notes draw the picture as well)
+ 1. New state -> when a thread object is created. we can run by calling start() method or kill by calling stop() method.
+ 2. Runnable state -> means thread is ready for execution and waiting for processor.
+ 3. Running state -> means thread has given its time for execution
+                    sleep(), suspend(), wait() - makes the thread go into suspended state
+                    suspend is revised by resume() method. - makes the thread go to runnable state
+                    wait() is revised by notify() method.
+                    yield() - makes the thread go to runnable state.
+                    sleep() - after mentioned ms it will go to runnable state
+   4. blocked state (above mentioned suspended) when it is stopped by entering into runnable state.
+                    it happens when thread is in sleep(), wait(), suspend()
+   5. Kill state - when thread is killed by calling kill() method or it has successfully completed execution
+
+
+  In java each thread has  priority( by default 5)  and based on priority the threads are executed. based on priority thre4ads are executed.
+  In general they are on first come first serve basis.
+   Priority methods - setPriority() and getPriority()
+   he thread class provides threadpriority constants ( 1 to 10 ) -> MIN_PRIORITY = 1; NORM_PRIORITY=5; MAX_PRORITY =10;
+    to set a thread priority (btwn 1 to 10 only or using 3 contants available)
+                   -> ThreadName.setPriority(int intNumber); or ThreadName.setPriority(NORM_PRIORITY);
+   eg: using example.java in multithreading
+        A aa = new A();
+        B bb = new B();t
+        C cc = new C();
+        cc.setPriority(MAX_PRIORITY);
+        bb.setPriority(aa.getPriority+1);
+        aa.start();
+        bb.start();
+        cc.start();
+  Thread methods - getId(), getPrority(), setPriority(), currentThread()
+  eg: Thread.currentThread().getId();
+      Thread.currentThread().getPriority();
+
+
+
+Synchronization in Java is a critical concept in concurrent programming that ensures multiple threads can interact with shared resources safely.
+In a nutshell, synchronization prevents race conditions, where the outcome of operations depends on the timing of thread execution.
+It is the capability to control the access of multiple threads to any shared resource.
+Synchronization is a better option where we want to allow only one thread to access the shared resource.
+
+assume there are two threads A and B and one threading data reads from a file, while the other thread at same time writes into that file which means
+ambiguty is created and it will lead to unexpcted execution of program(result). this is controlled with synchronization
+
+If you make any static method as synchronized, the lock will be on the class not on object.
+
+
